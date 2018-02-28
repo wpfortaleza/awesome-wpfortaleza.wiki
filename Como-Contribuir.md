@@ -1,5 +1,3 @@
-# Contribuindo
-
 ### Você tem aquele projeto que tem orgulho de mostrar pra todo mundo? Então, mostre para nós! 
 
 Siga os passos abaixos e contribua para listarmos os projetos mais bacanas dos membros da comunidade WordPress Fortaleza.
